@@ -5,7 +5,8 @@ This guide provides a simple, step-by-step process to resolve audio issues on th
 ## Steps to Fix Audio
 
 1. **Download the Realtek Audio Driver**
-   - Obtain the driver from the repository: `sp145324.exe`.
+   - Obtain the driver by [clicking here](https://ftp.hp.com/pub/softpaq/sp145001-145500/sp145324.exe): `sp145324.exe`.
+      - For your peace of mind: [review virus total scan](https://www.virustotal.com/gui/file/4541155ea2f3b5f362417119c7257c8d5437b4815f2af1444f5ea81691d0eb12) 
 
 2. **Install the Driver**
    - Run `sp145324.exe` and follow the on-screen instructions to install the driver.
